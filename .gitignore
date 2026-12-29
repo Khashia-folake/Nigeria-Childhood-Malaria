@@ -1,0 +1,11 @@
+data/
+*.dta
+*.csv
+*.parquet
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.envgi
